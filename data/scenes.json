@@ -1,0 +1,1643 @@
+{
+  "teacher_student__forgot_task": {
+    "speaker_a": {
+      "speaker_name": "先生",
+      "en": "You need to hand in your assignment on time. Why didn't you turn it in today?",
+      "ja": "課題は期限通りに提出しなさい。なぜ今日出さなかったの？"
+    },
+    "speaker_b": {
+      "speaker_name": "生徒",
+      "en": "I'm really sorry, Ms. Carter. I completely forgot about the deadline.",
+      "ja": "本当にすみません、カーター先生。締め切りを完全に忘れていました。"
+    },
+    "inner_voice": {
+      "speaker_name": "生徒の本音",
+      "en": "Ugh, give me a break... She's always so nagging about tiny things.",
+      "ja": "ちっ、勘弁してくれよ…細かいことでいつもガミガミうるさいなあ。"
+    },
+    "narration": {
+      "en": "The teacher scolded the student for neglecting his homework deadline.",
+      "ja": "教師は宿題の提出期限を怠ったことで生徒を叱責した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "hand in / turn in",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "（課題を）提出する",
+        "who_uses": "先生・上司・日常会話",
+        "caution": "会話では submit よりも句動詞が自然です。"
+      },
+      {
+        "term": "give me a break",
+        "layer": "inner_voice",
+        "register": "inner_thought",
+        "meaning_ja": "勘弁してくれよ",
+        "who_uses": "独り言・友達同士",
+        "caution": "目上の人に直接言うと非常に失礼になります。"
+      },
+      {
+        "term": "neglect",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "〜を怠る・おろそかにする",
+        "who_uses": "試験長文・記事",
+        "caution": "英検2級〜準1級の頻出文章語です。"
+      }
+    ]
+  },
+  "boss_subordinate__forgot_task": {
+    "speaker_a": {
+      "speaker_name": "上司",
+      "en": "We needed that report before the client meeting. How did this slip through the cracks?",
+      "ja": "顧客との会議前にあの報告書が必要だったんだ。どうして抜け落ちたんだ？"
+    },
+    "speaker_b": {
+      "speaker_name": "部下",
+      "en": "I sincerely apologize for the oversight. I will prioritize it and send it over within an hour.",
+      "ja": "見落としについて心よりお詫び申し上げます。最優先で対応し、1時間以内にお送りします。"
+    },
+    "inner_voice": {
+      "speaker_name": "部下の本音",
+      "en": "Oh man, I totally screwed up. My heart is pounding so fast right now.",
+      "ja": "やばい、完全にやらかした…。今心臓がバクバクしてる。"
+    },
+    "narration": {
+      "en": "The manager reprimanded his subordinate for failing to submit the critical document.",
+      "ja": "部長は重要な書類を提出しなかったことで部下を厳重に注意した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "slip through the cracks",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "抜け落ちる・見落とされる",
+        "who_uses": "ビジネス会話",
+        "caution": "直接責めつつ洗練されたビジネス表現です。"
+      },
+      {
+        "term": "oversight",
+        "layer": "speaker_b",
+        "register": "spoken_polite",
+        "meaning_ja": "見落とし・手抜かり",
+        "who_uses": "ビジネス謝罪",
+        "caution": "mistake よりプロフェッショナルに響きます。"
+      },
+      {
+        "term": "reprimand",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "戒告する・厳しく叱責する",
+        "who_uses": "ニュース・人事記録",
+        "caution": "公的・組織的な叱責を表す文章語です。"
+      }
+    ]
+  },
+  "best_friends__forgot_task": {
+    "speaker_a": {
+      "speaker_name": "友達A",
+      "en": "Dude, seriously? You promised you'd bring the tickets today!",
+      "ja": "おい、マジかよ？今日チケット持ってくるって約束したじゃん！"
+    },
+    "speaker_b": {
+      "speaker_name": "友達B",
+      "en": "My bad! It totally slipped my mind. Let me run back and grab them right now.",
+      "ja": "わりぃ！完全にド忘れしてた。今すぐダッシュで取りに帰るわ。"
+    },
+    "inner_voice": {
+      "speaker_name": "友達Bの本音",
+      "en": "Whew, thank goodness he's not actually mad. I owe him a coffee for sure.",
+      "ja": "ふぅ、本気で怒ってなくて助かった。あとで絶対コーヒーおごらないとな。"
+    },
+    "narration": {
+      "en": "The young man expressed frustration when his close friend forgot their prior arrangement.",
+      "ja": "親友が事前の約束を忘れていたため、青年は不満を露わにした。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "My bad.",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "ごめん、俺のミスだ",
+        "who_uses": "友達同士",
+        "caution": "目上の人にはNG。親友同士なら超自然です。"
+      },
+      {
+        "term": "slip one's mind",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "うっかりド忘れする",
+        "who_uses": "日常会話全般",
+        "caution": "記憶から滑り落ちるイメージの口語イディオムです。"
+      }
+    ]
+  },
+  "parent_child__forgot_task": {
+    "speaker_a": {
+      "speaker_name": "母親",
+      "en": "How many times do I have to tell you? Clean up your messy room before playing games!",
+      "ja": "何回言わせるの？ゲームする前に散らかった部屋を片付けなさい！"
+    },
+    "speaker_b": {
+      "speaker_name": "子ども",
+      "en": "Okay, okay, I'll do it right after this round! Don't get so mad!",
+      "ja": "わかったってば、この試合が終わったらすぐやるから！そんなに怒らないでよ！"
+    },
+    "inner_voice": {
+      "speaker_name": "子どもの本音",
+      "en": "Mom is always on my back. Why can't she just chill out for five minutes?",
+      "ja": "ママはいつもガミガミ言ってくるな。5分くらい大目に見てくれてもいいのに。"
+    },
+    "narration": {
+      "en": "The mother admonished her child for neglecting household chores.",
+      "ja": "母親は家の手伝いを怠った子どもに小言を言って諭した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "be on someone's back",
+        "layer": "inner_voice",
+        "register": "inner_thought",
+        "meaning_ja": "しつこくガミガミ言う",
+        "who_uses": "若者・子どもの愚痴",
+        "caution": "背中に乗りかかって文句を言うイメージです。"
+      },
+      {
+        "term": "admonish",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "諭す・軽く叱る",
+        "who_uses": "小説の地の文・上級試験",
+        "caution": "日常会話では使われない純粋な書き言葉です。"
+      }
+    ]
+  },
+  "couple__forgot_task": {
+    "speaker_a": {
+      "speaker_name": "パートナーA",
+      "en": "You completely forgot our anniversary dinner reservation, didn't you?",
+      "ja": "記念日のディナーの予約、すっかり忘れてたんでしょ？"
+    },
+    "speaker_b": {
+      "speaker_name": "パートナーB",
+      "en": "I'm so sorry, babe. Work has been crazy this week. Let me make it up to you tonight.",
+      "ja": "本当にごめん。今週仕事がバタバタで…。今夜必ず埋め合わせさせて。"
+    },
+    "inner_voice": {
+      "speaker_name": "パートナーBの本音",
+      "en": "I'm in huge trouble... I need to book a nice restaurant right this second.",
+      "ja": "これは大ピンチだ…今すぐどこか素敵なレストランを予約しないと。"
+    },
+    "narration": {
+      "en": "She confronted her partner after realizing he had overlooked their special occasion.",
+      "ja": "特別な記念日を彼が見落としていたことに気づき、彼女は問い詰めた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "make it up to someone",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "埋め合わせをする",
+        "who_uses": "恋人・家族・友人",
+        "caution": "謝罪後のフォローの定番フレーズです。"
+      },
+      {
+        "term": "confront",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "問い詰める・立ち向かう",
+        "who_uses": "ニュース・小説・英検2級",
+        "caution": "状況説明でよく使われる動詞です。"
+      }
+    ]
+  },
+  "teacher_student__being_late": {
+    "speaker_a": {
+      "speaker_name": "先生",
+      "en": "Class started ten minutes ago. What held you up this morning?",
+      "ja": "授業は10分前に始まっていますよ。今朝は何があって遅れたのですか？"
+    },
+    "speaker_b": {
+      "speaker_name": "生徒",
+      "en": "Sorry I'm late. The train was delayed due to a signal issue.",
+      "ja": "遅れてすみません。信号トラブルで電車が遅延していました。"
+    },
+    "inner_voice": {
+      "speaker_name": "生徒の本音",
+      "en": "Actually I overslept, so thank goodness the train really was delayed!",
+      "ja": "本当は寝坊したんだけど、電車が本当に遅延しててマジ助かった…！"
+    },
+    "narration": {
+      "en": "The student offered an excuse for his tardiness upon entering the classroom.",
+      "ja": "教室に入ると、生徒は遅刻に対する言い訳を述べた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "hold someone up",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "〜を遅らせる・足止めする",
+        "who_uses": "日常会話・先生",
+        "caution": "Why were you late? より自然な聞き方です。"
+      },
+      {
+        "term": "tardiness",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "遅刻・遅延",
+        "who_uses": "校則・文章語",
+        "caution": "会話の being late に対する文章語です。"
+      }
+    ]
+  },
+  "boss_subordinate__being_late": {
+    "speaker_a": {
+      "speaker_name": "上司",
+      "en": "You're fifteen minutes behind schedule. Let's get started right away.",
+      "ja": "予定より15分遅れているぞ。すぐに始めよう。"
+    },
+    "speaker_b": {
+      "speaker_name": "部下",
+      "en": "Apologies for keeping you waiting. Traffic was heavier than anticipated.",
+      "ja": "お待たせして申し訳ありません。予想以上に道路が渋滞しておりました。"
+    },
+    "inner_voice": {
+      "speaker_name": "部下の本音",
+      "en": "I'm sweating bullets right now. I shouldn't have stopped for coffee.",
+      "ja": "冷や汗が止まらない…。コーヒー買いに立ち寄るんじゃなかった。"
+    },
+    "narration": {
+      "en": "The employee apologized profusely for arriving late to the scheduled briefing.",
+      "ja": "社員は予定されていた説明会に遅れて到着したことを深く謝罪した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "anticipated",
+        "layer": "speaker_b",
+        "register": "spoken_polite",
+        "meaning_ja": "予想された・見込まれた",
+        "who_uses": "ビジネス会話",
+        "caution": "expected を少しフォーマルに響かせる定番語です。"
+      },
+      {
+        "term": "profusely",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "惜しみなく・深く",
+        "who_uses": "小説・試験長文",
+        "caution": "apologize profusely は文章の定番コロケーションです。"
+      }
+    ]
+  },
+  "best_friends__being_late": {
+    "speaker_a": {
+      "speaker_name": "友達A",
+      "en": "Finally! I've been standing here forever. Where were you?",
+      "ja": "やっと来た！ずっとここで待ってたんだぞ。どこにいたんだよ？"
+    },
+    "speaker_b": {
+      "speaker_name": "友達B",
+      "en": "Sorry, sorry! I lost track of time playing games. Drinks are on me!",
+      "ja": "ごめんごめん！ゲームしてて時間忘れてた。飲み物おごるから！"
+    },
+    "inner_voice": {
+      "speaker_name": "友達Bの本音",
+      "en": "Thank god offering a free drink always works on him.",
+      "ja": "飲み物おごる作戦がこいつには毎回効いて助かるわ。"
+    },
+    "narration": {
+      "en": "The friend arrived belatedly and offered to treat his companion to a beverage.",
+      "ja": "友人は遅れて到着し、連れに飲み物をおごることを申し出た。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "lose track of time",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "時間の経つのを忘れる",
+        "who_uses": "日常会話",
+        "caution": "友達同士の言い訳でよく使われます。"
+      },
+      {
+        "term": "belatedly",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "遅ればせながら",
+        "who_uses": "記事・地の文",
+        "caution": "late を硬く言い換えた副詞です。"
+      }
+    ]
+  },
+  "parent_child__being_late": {
+    "speaker_a": {
+      "speaker_name": "母親",
+      "en": "Do you know what time it is? You were supposed to be home by six!",
+      "ja": "今何時だと思ってるの？6時までには帰ってくる約束だったでしょ！"
+    },
+    "speaker_b": {
+      "speaker_name": "子ども",
+      "en": "I know, I'm sorry! We got carried away talking at the park.",
+      "ja": "わかってる、ごめん！公園で話が盛り上がっちゃって。"
+    },
+    "inner_voice": {
+      "speaker_name": "子どもの本音",
+      "en": "She looks super mad, so I'd better not talk back right now.",
+      "ja": "ママめちゃくちゃ怒ってるな、今は口答えしないでおこう。"
+    },
+    "narration": {
+      "en": "The mother reprimanded her child for violating the evening curfew.",
+      "ja": "母親は門限を破ったことで子どもを叱った。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "get carried away",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "夢中になりすぎる",
+        "who_uses": "日常会話",
+        "caution": "楽しさに流されて時間を忘れるニュアンスです。"
+      },
+      {
+        "term": "curfew",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "門限",
+        "who_uses": "ニュース・文章",
+        "caution": "英検2級レベルの重要名詞です。"
+      }
+    ]
+  },
+  "couple__being_late": {
+    "speaker_a": {
+      "speaker_name": "パートナーA",
+      "en": "I've been waiting outside in the cold for half an hour. You could have texted me!",
+      "ja": "寒い中外で30分も待ってたんだよ。LINEくらいできたでしょ！"
+    },
+    "speaker_b": {
+      "speaker_name": "パートナーB",
+      "en": "You're right, my phone died on the train. I'm really sorry for making you wait.",
+      "ja": "君の言う通りだ、電車でスマホの充電が切れてしまって。待たせて本当にごめん。"
+    },
+    "inner_voice": {
+      "speaker_name": "パートナーBの本音",
+      "en": "Note to self: always carry a portable charger before date night.",
+      "ja": "教訓：デートの夜は絶対にモバイルバッテリーを持ち歩こう。"
+    },
+    "narration": {
+      "en": "She voiced her irritation over his lack of communication while running late.",
+      "ja": "遅刻している間に連絡がなかったことに対し、彼女は苛立ちを口にした。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "my phone died",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "スマホの充電が切れた",
+        "who_uses": "日常会話全般",
+        "caution": "電池切れは die が会話では最も自然です。"
+      },
+      {
+        "term": "irritation",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "苛立ち・不快感",
+        "who_uses": "小説・長文",
+        "caution": "会話の annoyed に対応する名詞です。"
+      }
+    ]
+  },
+  "teacher_student__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "先生",
+      "en": "What seems to be the problem? You look like you have something on your mind.",
+      "ja": "どうしましたか？何か悩み事があるように見えますが。"
+    },
+    "speaker_b": {
+      "speaker_name": "生徒",
+      "en": "Could you possibly extend the deadline by one day? My laptop crashed last night.",
+      "ja": "提出期限を1日だけ延ばしていただけませんか？昨夜パソコンが故障してしまって。"
+    },
+    "inner_voice": {
+      "speaker_name": "生徒の本音",
+      "en": "Please say yes... If I get a zero on this paper, I'm totally doomed.",
+      "ja": "お願いだからOKして…このレポートが0点になったら単位が完全に終わる。"
+    },
+    "narration": {
+      "en": "The student politely requested an extension due to unexpected technical difficulties.",
+      "ja": "生徒は予期せぬ技術的トラブルを理由に、丁寧な口調で期限の延長を要請した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "Could you possibly",
+        "layer": "speaker_b",
+        "register": "spoken_polite",
+        "meaning_ja": "もしよろしければ〜していただけませんか",
+        "who_uses": "目上への丁寧な依頼",
+        "caution": "無理なお願いをする際の最上級クッション表現です。"
+      },
+      {
+        "term": "doomed",
+        "layer": "inner_voice",
+        "register": "inner_thought",
+        "meaning_ja": "終わった・絶望的だ",
+        "who_uses": "独り言・友達同士",
+        "caution": "大げさに絶望感を出す口語表現です。"
+      }
+    ]
+  },
+  "boss_subordinate__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "上司",
+      "en": "Do you have a minute? Something urgent just came up.",
+      "ja": "今ちょっといいか？急ぎの案件が入ってしまったんだ。"
+    },
+    "speaker_b": {
+      "speaker_name": "部下",
+      "en": "Sure, what do you need? Let me know how I can help.",
+      "ja": "はい、何でしょうか？私にできることがあればおっしゃってください。"
+    },
+    "inner_voice": {
+      "speaker_name": "部下の本音",
+      "en": "Please don't ask me to work overtime tonight... I already have dinner plans.",
+      "ja": "今夜の残業だけは頼まないでくれ…もう夕食の予定を入れてるんだ。"
+    },
+    "narration": {
+      "en": "The supervisor approached his team member to delegate an urgent task.",
+      "ja": "上司は緊急業務を任せるため、チームメンバーに声をかけた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "come up",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "急に持ち上がる・発生する",
+        "who_uses": "日常・職場",
+        "caution": "Something came up.（急用ができた）は定番です。"
+      },
+      {
+        "term": "delegate",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "（仕事を）委任する・任せる",
+        "who_uses": "ビジネス記事・英検準1級",
+        "caution": "マネジメント文脈で頻出の動詞です。"
+      }
+    ]
+  },
+  "best_friends__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "友達A",
+      "en": "Hey, can you do me a huge favor? Could you cover my shift this Saturday?",
+      "ja": "なあ、一生のお願い！今週土曜のバイトのシフト代わってくれない？"
+    },
+    "speaker_b": {
+      "speaker_name": "友達B",
+      "en": "Again? Man, you owe me big time! Fine, I'll take it.",
+      "ja": "またかよ？おい、大きな借りだからな！いいよ、代わってやるよ。"
+    },
+    "inner_voice": {
+      "speaker_name": "友達Bの本音",
+      "en": "Honestly I needed the extra cash anyway, so it's a win-win.",
+      "ja": "正直ちょうどバイト代稼ぎたかったところだから、WIN-WINなんだけどな。"
+    },
+    "narration": {
+      "en": "He reluctantly agreed to substitute for his friend at work over the weekend.",
+      "ja": "彼は週末の勤務を友人の代わりに引き受けることに渋々同意した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "cover my shift",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "バイトのシフトを代わる",
+        "who_uses": "アルバイト・同僚",
+        "caution": "接客やシフト制の職場で超頻出です。"
+      },
+      {
+        "term": "reluctantly",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "渋々・不本意ながら",
+        "who_uses": "小説・ニュース・英検2級",
+        "caution": "気持ちの抵抗を表す副詞です。"
+      }
+    ]
+  },
+  "parent_child__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "母親",
+      "en": "You're being unusually polite today. What do you want?",
+      "ja": "今日はやけに礼儀正しいわね。何か欲しいものでもあるの？"
+    },
+    "speaker_b": {
+      "speaker_name": "子ども",
+      "en": "Can I get an advance on my allowance? Everyone is going to the theme park!",
+      "ja": "お小遣いの前借りしてもいい？みんなテーマパークに行くんだよ！"
+    },
+    "inner_voice": {
+      "speaker_name": "子どもの本音",
+      "en": "Busted! She always sees right through me.",
+      "ja": "バレた！ママにはいつもお見通しなんだよなあ。"
+    },
+    "narration": {
+      "en": "The boy attempted to persuade his mother to grant him an advance on his allowance.",
+      "ja": "少年はお小遣いの前借りを認めてもらおうと母親の説得を試みた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "advance on allowance",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "お小遣いの前借り",
+        "who_uses": "親子会話",
+        "caution": "advance は給料や小遣いの前払いも指します。"
+      },
+      {
+        "term": "Busted!",
+        "layer": "inner_voice",
+        "register": "inner_thought",
+        "meaning_ja": "バレた！",
+        "who_uses": "若者・子ども",
+        "caution": "隠し事が見破られた瞬間のリアクション語です。"
+      }
+    ]
+  },
+  "couple__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "パートナーA",
+      "en": "Sweetie, would you mind picking up my parents from the airport tomorrow?",
+      "ja": "ねえ、明日空港まで私の両親を迎えに行ってくれないかな？"
+    },
+    "speaker_b": {
+      "speaker_name": "パートナーB",
+      "en": "Of course not, I'd be happy to. Just send me their flight details.",
+      "ja": "もちろんいいよ、喜んで。フライトの詳細だけ送っておいて。"
+    },
+    "inner_voice": {
+      "speaker_name": "パートナーBの本音",
+      "en": "Time to clean out the back seat of my car so I make a good impression!",
+      "ja": "いい印象を与えられるように、車の後部座席を掃除しておかないと！"
+    },
+    "narration": {
+      "en": "He readily consented to assist his partner with family transportation.",
+      "ja": "彼はパートナーの家族の送迎を手伝うことに快く承諾した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "would you mind ~ing",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "〜していただけますか",
+        "who_uses": "丁寧な依頼",
+        "caution": "承諾するときは No / Of course not で答えます。"
+      },
+      {
+        "term": "consent",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "同意する・承諾する",
+        "who_uses": "法律・医療・英検準1級",
+        "caution": "フォーマルな合意を表す文章語です。"
+      }
+    ]
+  },
+  "teacher_student__praise_success": {
+    "speaker_a": {
+      "speaker_name": "先生",
+      "en": "Your essay improved dramatically! You really put a lot of effort into this.",
+      "ja": "エッセイが劇的に良くなりましたね！本当にたくさんの努力を注ぎましたね。"
+    },
+    "speaker_b": {
+      "speaker_name": "生徒",
+      "en": "Thank you so much! Your feedback really helped me structure my ideas.",
+      "ja": "本当にありがとうございます！先生のフィードバックのおかげで考えを整理できました。"
+    },
+    "inner_voice": {
+      "speaker_name": "生徒の本音",
+      "en": "Yes! All those late nights at the library actually paid off!",
+      "ja": "やった！図書館で遅くまで粘った甲斐があったぞ！"
+    },
+    "narration": {
+      "en": "The instructor commended the pupil for his remarkable academic progress.",
+      "ja": "指導者は生徒の目覚ましい学業の進歩を称賛した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "pay off",
+        "layer": "inner_voice",
+        "register": "spoken_casual",
+        "meaning_ja": "（努力が）報われる",
+        "who_uses": "日常会話・独り言",
+        "caution": "Hard work pays off. は定番表現です。"
+      },
+      {
+        "term": "commend",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "称賛する・褒める",
+        "who_uses": "表彰状・英検準1級",
+        "caution": "公式に褒め称える文章語です。"
+      }
+    ]
+  },
+  "boss_subordinate__praise_success": {
+    "speaker_a": {
+      "speaker_name": "上司",
+      "en": "Great job on the presentation today. The client was thoroughly impressed.",
+      "ja": "今日のプレゼンは実に見事だった。顧客もすっかり感心していたぞ。"
+    },
+    "speaker_b": {
+      "speaker_name": "部下",
+      "en": "I appreciate that! I couldn't have pulled it off without the team's support.",
+      "ja": "ありがとうございます！チームのサポートなしでは成し遂げられませんでした。"
+    },
+    "inner_voice": {
+      "speaker_name": "部下の本音",
+      "en": "Nailed it! Maybe I'll treat myself to a nice steak dinner tonight.",
+      "ja": "完璧に決めた！今夜は自分へのご褒美にいいステーキでも食べようかな。"
+    },
+    "narration": {
+      "en": "The director acknowledged his subordinate's contribution to securing the contract.",
+      "ja": "部長は契約獲得に対する部下の貢献を高く評価した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "pull it off",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "見事にやってのける",
+        "who_uses": "職場・友人",
+        "caution": "困難な目標を達成したときの自然な句動詞です。"
+      },
+      {
+        "term": "Nailed it!",
+        "layer": "inner_voice",
+        "register": "inner_thought",
+        "meaning_ja": "完璧！・大成功！",
+        "who_uses": "独り言・仲間内",
+        "caution": "釘を真っ直ぐ打ち込むイメージのスラングです。"
+      }
+    ]
+  },
+  "best_friends__praise_success": {
+    "speaker_a": {
+      "speaker_name": "友達A",
+      "en": "No way, you passed on your first try?! You're a total legend!",
+      "ja": "ウソだろ、一発合格したのかよ？！お前マジで伝説だわ！"
+    },
+    "speaker_b": {
+      "speaker_name": "友達B",
+      "en": "I still can't believe it myself! Let's go celebrate tonight!",
+      "ja": "自分でもまだ信じられないよ！今夜お祝いに飲みに行こうぜ！"
+    },
+    "inner_voice": {
+      "speaker_name": "友達Bの本音",
+      "en": "Honestly, I was terrified I failed until I saw my score online.",
+      "ja": "正直、ネットでスコア見るまでは落ちたと思って生きた心地がしなかったよ。"
+    },
+    "narration": {
+      "en": "The friends rejoiced enthusiastically upon learning of the examination results.",
+      "ja": "試験結果を知り、友人たちは熱狂的に喜び合った。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "legend",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "最高なやつ・神（褒め言葉）",
+        "who_uses": "若者・親友同士",
+        "caution": "英語圏では日常的な最大級の褒め言葉です。"
+      },
+      {
+        "term": "rejoice",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "大いに喜ぶ",
+        "who_uses": "文学・英検準1級",
+        "caution": "書き言葉で喜びを描写する動詞です。"
+      }
+    ]
+  },
+  "parent_child__praise_success": {
+    "speaker_a": {
+      "speaker_name": "母親",
+      "en": "Look at you! I'm so proud of how hard you practiced for this recital.",
+      "ja": "すごいじゃない！この発表会のためにどれだけ一生懸命練習したか、ママは本当に誇らしいわ。"
+    },
+    "speaker_b": {
+      "speaker_name": "子ども",
+      "en": "Thanks, Mom! Did you see me nail the hardest part at the end?",
+      "ja": "ありがとうママ！最後の一番難しいパートを完璧に弾けたの見てた？"
+    },
+    "inner_voice": {
+      "speaker_name": "子どもの本音",
+      "en": "My hands were shaking so much, I'm just glad I didn't mess up!",
+      "ja": "手がめちゃくちゃ震えてたけど、ミスしなくて本当に良かった！"
+    },
+    "narration": {
+      "en": "The mother expressed immense pride in her child's musical performance.",
+      "ja": "母親は子どもの音楽演奏に対して深い誇りを表した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "I'm proud of you.",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "あなたを誇りに思う・よく頑張ったね",
+        "who_uses": "親→子・先生→生徒",
+        "caution": "相手を心から褒めるときの温かい定番表現です。"
+      },
+      {
+        "term": "immense",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "計り知れない・莫大な",
+        "who_uses": "記事・評論・英検2級",
+        "caution": "huge を文章語に置き換えた形容詞です。"
+      }
+    ]
+  },
+  "couple__praise_success": {
+    "speaker_a": {
+      "speaker_name": "パートナーA",
+      "en": "Congratulations, honey! You deserve this promotion more than anyone.",
+      "ja": "おめでとう！誰よりもあなたがこの昇進にふさわしいよ。"
+    },
+    "speaker_b": {
+      "speaker_name": "パートナーB",
+      "en": "Thanks for always having my back. I couldn't have done it without you.",
+      "ja": "いつも支えてくれてありがとう。君がいなかったら達成できなかったよ。"
+    },
+    "inner_voice": {
+      "speaker_name": "パートナーBの本音",
+      "en": "Seeing her so happy makes all the stress worth it.",
+      "ja": "彼女がこんなに喜んでくれるなら、これまでのストレスも全部吹き飛ぶな。"
+    },
+    "narration": {
+      "en": "She warmly congratulated her partner on his well-earned career advancement.",
+      "ja": "彼女はパートナーの正当に勝ち取ったキャリアの昇進を温かく祝福した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "have someone's back",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "全面的に支える・味方になる",
+        "who_uses": "恋人・親友・同僚",
+        "caution": "背中を守る意味の温かい口語イディオムです。"
+      },
+      {
+        "term": "advancement",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "昇進・前進",
+        "who_uses": "ビジネス記事・履歴書",
+        "caution": "promotion の客観的・フォーマルな表現です。"
+      }
+    ]
+  },
+  "cafe_barista_customer__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "店員",
+      "en": "Hi there! What can I get started for you? Would you like room for cream?",
+      "ja": "いらっしゃいませ！ご注文は何になさいますか？ミルクを入れるスペースは空けますか？"
+    },
+    "speaker_b": {
+      "speaker_name": "お客さん",
+      "en": "Can I get a tall oat milk latte, extra hot, for here? And a blueberry scone.",
+      "ja": "トールのオーツミルクラテを熱めで、店内利用でお願いします。あとブルーベリースコーンも。"
+    },
+    "inner_voice": {
+      "speaker_name": "お客さんの本音",
+      "en": "I really need a strong caffeine kick right now or I'll fall asleep in my afternoon meeting.",
+      "ja": "今すぐ強烈なカフェインを入れないと、午後の会議で確実に寝落ちする…。"
+    },
+    "narration": {
+      "en": "The customer placed a customized espresso order at the bustling neighborhood café.",
+      "ja": "客は賑やかな近所のカフェで、好みに合わせたエスプレッソの注文を行った。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "room for cream",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "ミルクを足すためのカップ上部の余裕",
+        "who_uses": "カフェ店員（英語圏定番）",
+        "caution": "ブラックコーヒーを頼むと必ず聞かれる接客フレーズです。"
+      },
+      {
+        "term": "for here / to go",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "店内飲食で／持ち帰りで",
+        "who_uses": "カフェ・ファストフード",
+        "caution": "イギリス英語では eat in / takeaway と言います。"
+      },
+      {
+        "term": "caffeine kick",
+        "layer": "inner_voice",
+        "register": "inner_thought",
+        "meaning_ja": "カフェインの覚醒効果・一撃",
+        "who_uses": "日常会話・独り言",
+        "caution": "眠気覚ましのコーヒー効果を指す口語表現です。"
+      }
+    ]
+  },
+  "street_strangers__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "通行人A",
+      "en": "Excuse me, sorry to bother you. Could you point me toward the nearest subway station?",
+      "ja": "すみません、お呼び止めして恐縮です。一番近い地下鉄の駅はどちらの方向でしょうか？"
+    },
+    "speaker_b": {
+      "speaker_name": "通行人B",
+      "en": "Sure! Go straight down this block, take a left at the pharmacy, and you'll see the entrance.",
+      "ja": "ええ！この区画をまっすぐ行って、薬局を左に曲がれば入り口が見えますよ。"
+    },
+    "inner_voice": {
+      "speaker_name": "通行人Bの本音",
+      "en": "I hope I gave the right directions... Wait, is that pharmacy still open or did it close?",
+      "ja": "正しい道順を教えられたかな…待てよ、あの薬局まだ営業してたっけ？"
+    },
+    "narration": {
+      "en": "A pedestrian politely inquired about directions from a passerby on the street.",
+      "ja": "歩行者は路上の通行人に対して丁寧な口調で道順を尋ねた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "sorry to bother you",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "お手数をおかけしてすみません",
+        "who_uses": "見知らぬ人への声かけ",
+        "caution": "街中で知らない人に話しかける際の必須クッション言葉です。"
+      },
+      {
+        "term": "point me toward ~",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "〜の方向を教えてもらえますか",
+        "who_uses": "道案内を頼むとき",
+        "caution": "How do I get to ~? より柔らかくネイティブらしい聞き方です。"
+      },
+      {
+        "term": "pedestrian / passerby",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "歩行者／通行人",
+        "who_uses": "ニュース・交通記事・英検2級",
+        "caution": "会話では stranger / person と言い、記事で使い分けます。"
+      }
+    ]
+  },
+  "cityhall_clerk_citizen__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "窓口職員",
+      "en": "Next in line, please. Did you fill out the residence registration form and bring valid photo ID?",
+      "ja": "次にお待ちの方どうぞ。住民登録届のご記入と、有効な写真付き身分証明書はお持ちですか？"
+    },
+    "speaker_b": {
+      "speaker_name": "市民",
+      "en": "Yes, here is my passport and the application. Do I also need proof of address?",
+      "ja": "はい、こちらがパスポートと申請書です。住所証明も必要でしょうか？"
+    },
+    "inner_voice": {
+      "speaker_name": "市民の本音",
+      "en": "Bureaucracy is such a headache... I really hope I don't have to wait another forty minutes.",
+      "ja": "お役所手続きって本当に頭が痛い…。もう40分も待たされないといいんだけど。"
+    },
+    "narration": {
+      "en": "The municipal clerk verified the applicant's identification documents at the service counter.",
+      "ja": "市役所の窓口職員はサービスカウンターで申請者の本人確認書類を確認した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "valid photo ID",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "有効期限内の顔写真付き身分証",
+        "who_uses": "役所・銀行・空港",
+        "caution": "driver's license や passport をまとめて指す公的表現です。"
+      },
+      {
+        "term": "bureaucracy",
+        "layer": "inner_voice",
+        "register": "written_formal",
+        "meaning_ja": "お役所仕事・煩雑な官僚手続き",
+        "who_uses": "ニュース・大人の愚痴・英検準1級",
+        "caution": "非効率な手続きへの不満を表すときにもよく使われます。"
+      },
+      {
+        "term": "municipal",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "市の・地方自治体の",
+        "who_uses": "公文書・ニュース・英検準1級",
+        "caution": "city hall（市役所）を形容詞化した文章語です。"
+      }
+    ]
+  },
+  "doctor_patient__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "医師",
+      "en": "What brings you in today? How long have you been experiencing these symptoms?",
+      "ja": "今日はどうされましたか？いつ頃からこうした症状が出ていますか？"
+    },
+    "speaker_b": {
+      "speaker_name": "患者",
+      "en": "I've had a persistent sore throat and a mild fever since Tuesday. Should I take antibiotics?",
+      "ja": "火曜日から喉の痛みが続いていて微熱もあります。抗生物質を飲んだ方がいいでしょうか？"
+    },
+    "inner_voice": {
+      "speaker_name": "患者の本音",
+      "en": "Please don't tell me I need a shot or have to cancel my weekend trip...",
+      "ja": "注射が必要とか、週末の旅行をキャンセルしろとか言われませんように…。"
+    },
+    "narration": {
+      "en": "The physician examined the patient and assessed whether a prescription was necessary.",
+      "ja": "医師は患者を診察し、処方箋が必要かどうかを評価した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "What brings you in today?",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "今日はどのような症状でお越しですか？",
+        "who_uses": "医師・看護師",
+        "caution": "病院の診察室で医師が最初に聞く決まり文句です。"
+      },
+      {
+        "term": "persistent",
+        "layer": "speaker_b",
+        "register": "spoken_polite",
+        "meaning_ja": "しつこく続く・持続性の",
+        "who_uses": "医療相談・ビジネス・英検2級",
+        "caution": "symptoms（症状）や cough（咳）と相性抜群の形容詞です。"
+      },
+      {
+        "term": "physician / prescription",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "内科医／処方箋",
+        "who_uses": "医療記事・保険書類",
+        "caution": "会話の doctor / medicine を専門的に表現した語彙です。"
+      }
+    ]
+  },
+  "child_teacher_parent__adult_talk_mode": {
+    "speaker_a": {
+      "speaker_name": "担任の先生",
+      "en": "Thank you for coming in today. Leo is very bright, though he sometimes gets distracted during group work.",
+      "ja": "本日はお越しいただきありがとうございます。レオ君はとても聡明ですが、グループ作業中に少し気が散ることがあります。"
+    },
+    "speaker_b": {
+      "speaker_name": "保護者",
+      "en": "I completely understand. We've been trying to help him stay focused at home as well.",
+      "ja": "よく分かります。家庭でも集中力を保てるよう声かけを工夫しているところです。"
+    },
+    "inner_voice": {
+      "speaker_name": "保護者の本音",
+      "en": "In other words, he won't stop chatting with his friends in class... We're gonna have a talk tonight.",
+      "ja": "要するに授業中ずっと友達とおしゃべりしてるってことね…。今夜しっかり話し合わなきゃ。"
+    },
+    "narration": {
+      "en": "The homeroom teacher diplomatically addressed the child's classroom behavior during the parent-teacher conference.",
+      "ja": "担任教師は保護者面談において、子どもの教室での態度について角が立たないよう配慮しながら伝えた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "get distracted",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "気が散る・集中が途切れる",
+        "who_uses": "教育現場・職場",
+        "caution": "「不真面目だ」と直接責めずに状況を伝える大人の表現です。"
+      },
+      {
+        "term": "In other words",
+        "layer": "inner_voice",
+        "register": "spoken_casual",
+        "meaning_ja": "要するに・言い換えると",
+        "who_uses": "会話・思考の整理",
+        "caution": "相手の遠回しな建前を本音に翻訳するときの定番フレーズです。"
+      },
+      {
+        "term": "diplomatically",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "外交的に・角を立てず巧みに",
+        "who_uses": "評論・ニュース・英検準1級",
+        "caution": "大人の配慮ある話し方を描写する副詞です。"
+      }
+    ]
+  },
+  "fellow_parents__adult_talk_mode": {
+    "speaker_a": {
+      "speaker_name": "保護者A",
+      "en": "Oh, hi! Long time no see. Your daughter did such an amazing job in the school play!",
+      "ja": "あら、こんにちは！お久しぶりです。お嬢さん、学芸会で本当に素晴らしい演技でしたね！"
+    },
+    "speaker_b": {
+      "speaker_name": "保護者B",
+      "en": "That's so sweet of you to say! Your son's solo part was wonderful too. How is your week going?",
+      "ja": "そう言っていただけて嬉しいです！息子さんのソロパートも素敵でしたよ。今週はお忙しいですか？"
+    },
+    "inner_voice": {
+      "speaker_name": "保護者Bの本音",
+      "en": "I'm so exhausted from work and school prep... I hope I can wrap this chat up in two minutes.",
+      "ja": "仕事と学校の準備でヘトヘト…。あと2分くらいで立ち話を切り上げられるといいな。"
+    },
+    "narration": {
+      "en": "The two acquaintances exchanged pleasantries while waiting outside the school gate.",
+      "ja": "二人の知人は校門の外で待ちながら、社交辞令の挨拶を交わした。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "That's so sweet of you to say.",
+        "layer": "speaker_b",
+        "register": "spoken_polite",
+        "meaning_ja": "そう言っていただけて嬉しいです",
+        "who_uses": "ママ友・近所・丁寧な会話",
+        "caution": "褒められたときに謙遜しすぎずスマートに返す大人のフレーズです。"
+      },
+      {
+        "term": "wrap ~ up",
+        "layer": "inner_voice",
+        "register": "spoken_casual",
+        "meaning_ja": "〜を切り上げる・締めくくる",
+        "who_uses": "日常会話・会議",
+        "caution": "会話や仕事を終わらせる意味の便利な句動詞です。"
+      },
+      {
+        "term": "exchange pleasantries",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "社交辞令を交わす・世間話をする",
+        "who_uses": "小説・記事",
+        "caution": "少し知っている人同士の儀礼的な会話を表す決まり文句です。"
+      }
+    ]
+  },
+  "distant_relatives__adult_talk_mode": {
+    "speaker_a": {
+      "speaker_name": "叔母・叔父",
+      "en": "Look how grown up you've become! Are you still at that tech company in Tokyo?",
+      "ja": "まあ、すっかり大人になって！今でも東京のあのIT企業に勤めているの？"
+    },
+    "speaker_b": {
+      "speaker_name": "甥・姪",
+      "en": "Actually, I switched jobs last year. Things are busy, but I'm really enjoying the new role.",
+      "ja": "実は昨年転職したんです。忙しいですが、新しい仕事はとてもやりがいがありますよ。"
+    },
+    "inner_voice": {
+      "speaker_name": "甥・姪の本音",
+      "en": "Please don't ask me when I'm getting married next... Let me just eat my dinner in peace!",
+      "ja": "次は『結婚はまだなの？』って質問が来ませんように…。静かにご飯を食べさせて！"
+    },
+    "narration": {
+      "en": "Relatives who rarely saw each other caught up on major life milestones during the annual gathering.",
+      "ja": "めったに会わない親戚同士が、年に一度の集まりで人生の節目となる近況を報告し合った。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "switch jobs",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "転職する",
+        "who_uses": "日常会話全般",
+        "caution": "change jobs よりも自然で会話的な言い回しです。"
+      },
+      {
+        "term": "in peace",
+        "layer": "inner_voice",
+        "register": "spoken_casual",
+        "meaning_ja": "邪魔されずに・静かに",
+        "who_uses": "日常会話・独り言",
+        "caution": "leave me in peace（そっとしておいて）でも使います。"
+      },
+      {
+        "term": "catch up on ~",
+        "layer": "narration",
+        "register": "spoken_polite",
+        "meaning_ja": "〜の近況を報告し合う・遅れを取り戻す",
+        "who_uses": "日常・記事",
+        "caution": "久しぶりの再会で最もよく使われる句動詞です。"
+      }
+    ]
+  },
+  "neighbors__ask_favor": {
+    "speaker_a": {
+      "speaker_name": "隣人A",
+      "en": "Hi there, sorry to catch you on your way out. Could you possibly keep an eye on our packages while we're away this weekend?",
+      "ja": "こんにちは、お出かけのところすみません。今週末留守にする間、うちの宅配便を少し気にかけていただけますか？"
+    },
+    "speaker_b": {
+      "speaker_name": "隣人B",
+      "en": "No problem at all! I'll bring them inside for you so they don't sit out on the porch.",
+      "ja": "お安い御用ですよ！玄関先に置きっぱなしにならないよう、中に入れて預かっておきますね。"
+    },
+    "inner_voice": {
+      "speaker_name": "隣人Bの本音",
+      "en": "Being on good terms with the neighbors always pays off when we need a favor too.",
+      "ja": "ご近所さんと良好な関係を保っておくと、こっちが頼み事をするときも助かるからね。"
+    },
+    "narration": {
+      "en": "The resident kindly agreed to watch over his neighbor's deliveries during their weekend absence.",
+      "ja": "住民は隣人が週末不在にする間、宅配物を預かることに快く同意した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "keep an eye on ~",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "〜を見守る・気をつけて見ておく",
+        "who_uses": "隣人・家族・同僚",
+        "caution": "荷物や子どもの様子をちょっと見ておく際の定番イディオムです。"
+      },
+      {
+        "term": "on good terms with ~",
+        "layer": "inner_voice",
+        "register": "spoken_polite",
+        "meaning_ja": "〜と良好な関係で",
+        "who_uses": "人間関係全般",
+        "caution": "仲が良い・円満な関係を表現する重要熟語です。"
+      }
+    ]
+  },
+  "ballet_teacher_student__gentle_mentor": {
+    "speaker_a": {
+      "speaker_name": "バレエ先生",
+      "en": "Beautiful effort on that pirouette! Now, try keeping your shoulders relaxed and spotting the mirror.",
+      "ja": "今のピルエット、とても良いチャレンジでしたよ！次は肩の力を抜いて、鏡の一点を見つめてみましょう。"
+    },
+    "speaker_b": {
+      "speaker_name": "バレエ生徒",
+      "en": "Thank you! When I spot the mirror, I don't feel as dizzy anymore.",
+      "ja": "ありがとうございます！鏡を見るようにすると、目が回りにくくなりました。"
+    },
+    "inner_voice": {
+      "speaker_name": "バレエ生徒の本音",
+      "en": "I love how encouraging she is! It makes me want to practice ten times harder.",
+      "ja": "先生はいつも励ましてくれるから大好き！10倍練習したくなっちゃう。"
+    },
+    "narration": {
+      "en": "The supportive ballet instructor offered constructive encouragement to refine the dancer's technique.",
+      "ja": "支援的なバレエ指導者は、ダンサーの技術を磨くために建設的な励ましの言葉をかけた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "spot (the mirror)",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "（回転時に）一点を見つめて首を切る",
+        "who_uses": "バレエ・ダンス専門用語",
+        "caution": "回転で目を回さないためのバレエ特有の技術用語です。"
+      },
+      {
+        "term": "constructive",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "建設的な・前向きな",
+        "who_uses": "教育・ビジネス評価・英検2級",
+        "caution": "批判ではなく改善につながる助言を表す形容詞です。"
+      }
+    ]
+  },
+  "ballet_teacher_student__strict_mentor": {
+    "speaker_a": {
+      "speaker_name": "バレエ先生",
+      "en": "Again! Your posture is collapsing on the landing. Pull up your core and point your toes!",
+      "ja": "もう一度！着地で姿勢が崩れています。体幹を引き上げて、つま先まで神経を伸ばしなさい！"
+    },
+    "speaker_b": {
+      "speaker_name": "バレエ生徒",
+      "en": "Yes, ma'am. I'll engage my core and hold the balance longer this time.",
+      "ja": "はい、先生。今度は体幹を意識して、もっと長くバランスを保ちます。"
+    },
+    "inner_voice": {
+      "speaker_name": "バレエ生徒の本音",
+      "en": "My calves are burning like crazy... How many more times are we gonna repeat this combo?",
+      "ja": "ふくらはぎが燃えるように痛い…。あと何回この振り付けを繰り返すんだろう。"
+    },
+    "narration": {
+      "en": "The demanding instructor insisted on immediate correction of the student's alignment and form.",
+      "ja": "厳格な指導者は、生徒の体の軸とフォームを即座に修正するよう厳しく要求した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "engage one's core",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "体幹に力を入れる・腹筋を使う",
+        "who_uses": "バレエ・ヨガ・筋トレ",
+        "caution": "フィットネスやダンス指導で超頻出の身体操作表現です。"
+      },
+      {
+        "term": "demanding",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "要求の厳しい・骨の折れる",
+        "who_uses": "人物描写・記事・英検2級",
+        "caution": "strict よりも「高い水準を求めるプロ意識」のニュアンスがあります。"
+      }
+    ]
+  },
+  "piano_teacher_student__gentle_mentor": {
+    "speaker_a": {
+      "speaker_name": "ピアノ先生",
+      "en": "You've got the notes down really well! Let's soften the left-hand accompaniment so the melody sings.",
+      "ja": "音はしっかり掴めていますね！メロディが歌うように、左手の伴奏をもう少し優しく弾いてみましょう。"
+    },
+    "speaker_b": {
+      "speaker_name": "ピアノ生徒",
+      "en": "Oh, I see! Playing the left hand lighter makes the main tune stand out.",
+      "ja": "あ、なるほど！左手を軽く弾くと主旋律が際立ちますね。"
+    },
+    "inner_voice": {
+      "speaker_name": "ピアノ生徒の本音",
+      "en": "Phew, I barely practiced this week, so I'm glad she focused on expression instead of scolding me!",
+      "ja": "ふぅ、今週ほとんど練習できなかったから、怒られずに表現のアドバイスをもらえて助かった！"
+    },
+    "narration": {
+      "en": "The patient piano teacher guided her pupil toward more expressive musical phrasing.",
+      "ja": "忍耐強いピアノ教師は、より表情豊かな音楽のフレージングへと生徒を導いた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "accompaniment",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "伴奏",
+        "who_uses": "音楽レッスン・楽典",
+        "caution": "melody（主旋律）と対になる基本音楽用語です。"
+      },
+      {
+        "term": "stand out",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "際立つ・目立つ",
+        "who_uses": "日常会話全般",
+        "caution": "音や人が周囲より浮かび上がって見える様子を表します。"
+      }
+    ]
+  },
+  "piano_teacher_student__strict_mentor": {
+    "speaker_a": {
+      "speaker_name": "ピアノ先生",
+      "en": "Stop rushing the tempo! Did you practice with a metronome like I instructed last week?",
+      "ja": "テンポを走らせないで！先週指示した通り、メトロノームを使って練習しましたか？"
+    },
+    "speaker_b": {
+      "speaker_name": "ピアノ生徒",
+      "en": "I'm sorry, I only practiced at full speed without checking the beat.",
+      "ja": "すみません、拍を確認せずに速いテンポだけで練習してしまいました。"
+    },
+    "inner_voice": {
+      "speaker_name": "ピアノ生徒の本音",
+      "en": "Busted again... She can always tell within five seconds whether I used a metronome.",
+      "ja": "またバレた…。メトロノームを使ったかどうか、先生には5秒で完全に見抜かれる。"
+    },
+    "narration": {
+      "en": "The rigorous music teacher admonished the student for neglecting foundational rhythm drills.",
+      "ja": "厳格な音楽教師は、基礎的なリズム練習を怠った生徒を厳しく諭した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "rushing the tempo",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "テンポが速くなる・走る",
+        "who_uses": "音楽演奏・バンド・レッスン",
+        "caution": "逆に遅れることは dragging と言います。"
+      },
+      {
+        "term": "rigorous",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "厳格な・徹底的な",
+        "who_uses": "学術・教育記事・英検準1級",
+        "caution": "基準が厳しく妥協がない様子を表す形容詞です。"
+      }
+    ]
+  },
+  "siblings__kid_talk_mode": {
+    "speaker_a": {
+      "speaker_name": "兄・姉",
+      "en": "Hey! That's my pudding you're eating! It literally had my name written on the lid!",
+      "ja": "ちょっと！それ私が食べようと思ってたプリンじゃん！フタに思いっきり名前書いてあったでしょ！"
+    },
+    "speaker_b": {
+      "speaker_name": "弟・妹",
+      "en": "No way, you didn't eat it for two days, so it was fair game! Stop being such a crybaby!",
+      "ja": "知らないよ、2日間も食べてなかったんだから早い者勝ちじゃん！泣き虫みたいに騒ぐなよ！"
+    },
+    "inner_voice": {
+      "speaker_name": "弟・妹の本音",
+      "en": "Uh oh, she's gonna tell Mom. Maybe I should offer her half of my chocolate bar.",
+      "ja": "やばい、ママに言いつけられるかも。チョコバー半分あげようかな。"
+    },
+    "narration": {
+      "en": "The siblings squabbled loudly over a dessert item stored in the family refrigerator.",
+      "ja": "兄弟は家庭用冷蔵庫に保管されていたデザートをめぐって大声で口喧嘩をした。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "fair game",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "正当な標的・誰が取っても文句なしの物",
+        "who_uses": "兄弟・友達・スポーツ",
+        "caution": "「ルール上狙ってOKなもの」を指す口語表現です。"
+      },
+      {
+        "term": "squabble",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "くだらないことで口喧嘩する",
+        "who_uses": "小説・物語の地の文",
+        "caution": "argue よりも「些細なことでの小競り合い」を表す動詞です。"
+      }
+    ]
+  },
+  "married_couple__adult_talk_mode": {
+    "speaker_a": {
+      "speaker_name": "妻・パートナー",
+      "en": "Honey, we need to go over our monthly budget. Utility bills and groceries have really crept up.",
+      "ja": "ねえ、今月の家計簿を一緒に見直しましょう。光熱費と食費がじわじわ上がっているの。"
+    },
+    "speaker_b": {
+      "speaker_name": "夫・パートナー",
+      "en": "You're right. Let's cut back on eating out this month and cook at home more often.",
+      "ja": "その通りだね。今月は外食を控えて、もっと自炊するようにしよう。"
+    },
+    "inner_voice": {
+      "speaker_name": "夫・パートナーの本音",
+      "en": "There goes my plan to buy that new guitar pedal this month...",
+      "ja": "今月あの新しいギターエフェクターを買う計画はこれで消えたな…。"
+    },
+    "narration": {
+      "en": "The spouses discussed household finances and agreed to curb discretionary spending.",
+      "ja": "夫婦は家計について話し合い、裁量的な出費を抑えることで合意した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "creep up",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "（費用・数値が）じわじわ上昇する",
+        "who_uses": "家計・ビジネス経済",
+        "caution": "気づかないうちに少しずつ増えるニュアンスです。"
+      },
+      {
+        "term": "cut back on ~",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "〜を削減する・控える",
+        "who_uses": "日常会話・健康・節約",
+        "caution": "reduce の会話的な句動詞です。"
+      },
+      {
+        "term": "discretionary spending",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "裁量的支出（生活必需品以外の自由な出費）",
+        "who_uses": "経済ニュース・家計レポート",
+        "caution": "専門的な経済・家計用語です。"
+      }
+    ]
+  },
+  "politician_voter__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "政治家",
+      "en": "Thank you for raising that concern. Rest assured, revitalizing our local economy and lowering taxes are my top priorities.",
+      "ja": "ご懸念をお寄せいただきありがとうございます。ご安心ください、地域経済の活性化と減税は私の最優先課題です。"
+    },
+    "speaker_b": {
+      "speaker_name": "有権者",
+      "en": "We hear promises every election cycle, but families here are struggling with rising living costs right now.",
+      "ja": "選挙のたびに公約は聞きますが、ここの家庭は今まさに生活費の高騰に苦しんでいるんです。"
+    },
+    "inner_voice": {
+      "speaker_name": "政治家の本音",
+      "en": "The cameras are rolling—smile warmly, nod empathetically, and stay strictly on message.",
+      "ja": "テレビカメラが回っているぞ――温かく微笑み、共感して頷き、絶対に台本通りのメッセージを崩すな。"
+    },
+    "narration": {
+      "en": "The candidate attempted to reassure skeptical constituents during a town hall campaign stop.",
+      "ja": "候補者はタウンホール選挙遊説の場で、懐疑的な有権者を安心させようと試みた。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "Rest assured",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "どうぞご安心ください",
+        "who_uses": "政治家・企業代表・公式発言",
+        "caution": "公的な場で信頼を勝ち取ろうとするときに多用される決まり文句です。"
+      },
+      {
+        "term": "stay on message",
+        "layer": "inner_voice",
+        "register": "spoken_casual",
+        "meaning_ja": "一貫した主張（台本）から逸れない",
+        "who_uses": "政治・広報・PR業界",
+        "caution": "メディア対応で失言を防ぐための政治専門用語です。"
+      },
+      {
+        "term": "constituent",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "有権者・選挙区の住民",
+        "who_uses": "政治ニュース・英検準1級",
+        "caution": "voter よりも「特定の選挙区の支持基盤」を表す報道用語です。"
+      }
+    ]
+  },
+  "politician_reporter__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "政治記者",
+      "en": "Minister, critics allege that the new subsidy disproportionately favors major corporations. How do you respond?",
+      "ja": "大臣、批判派は今回の新たな補助金が大企業に不釣り合いなほど有利だと主張していますが、どうお答えになりますか？"
+    },
+    "speaker_b": {
+      "speaker_name": "政治家",
+      "en": "That characterization is entirely inaccurate. The legislation is designed to stimulate job growth across all sectors.",
+      "ja": "そのような見方はまったく事実に反します。本法案はあらゆる産業分野での雇用創出を促すよう設計されています。"
+    },
+    "inner_voice": {
+      "speaker_name": "政治家の本音",
+      "en": "Nice try, but I'm not giving you a soundbite you can twist on tonight's evening news.",
+      "ja": "いい質問だが、今夜の夕方のニュースで切り取られるような決め台詞は絶対に言わないぞ。"
+    },
+    "narration": {
+      "en": "The journalist pressed the cabinet official regarding allegations of corporate favoritism.",
+      "ja": "記者は企業優遇の疑惑をめぐり、閣僚に対して鋭く追及した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "allege",
+        "layer": "speaker_a",
+        "register": "written_formal",
+        "meaning_ja": "（証拠未確定のまま）〜と主張する・申し立てる",
+        "who_uses": "報道記者・ニュース・英検準1級",
+        "caution": "ジャーナリズムで疑惑を報じる際の必須動詞です。"
+      },
+      {
+        "term": "soundbite",
+        "layer": "inner_voice",
+        "register": "spoken_casual",
+        "meaning_ja": "（ニュースで切り取られる）短い印象的な発言",
+        "who_uses": "メディア・政治業界",
+        "caution": "政治家が最も警戒し、同時に狙う報道用語です。"
+      },
+      {
+        "term": "legislation",
+        "layer": "speaker_b",
+        "register": "written_formal",
+        "meaning_ja": "法律・立法・法案",
+        "who_uses": "政治・法律・英検2級〜準1級",
+        "caution": "law を公的・集合的に表すフォーマル名詞です。"
+      }
+    ]
+  },
+  "politicians_backroom__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "ベテラン議員",
+      "en": "If we want this bill passed before the recess, we'll have to compromise on the infrastructure clause.",
+      "ja": "休会前にこの法案を通したいなら、インフラ条項については妥協せざるを得ないな。"
+    },
+    "speaker_b": {
+      "speaker_name": "若手議員",
+      "en": "Agreed. If we rally the moderate faction, we should have enough votes to overcome a filibuster.",
+      "ja": "同意します。穏健派の派閥をまとめ上げれば、議事妨害を突破するのに十分な票数を確保できるはずです。"
+    },
+    "inner_voice": {
+      "speaker_name": "若手議員の本音",
+      "en": "Backing his bill now is a calculated move—he'll owe me a committee seat next term.",
+      "ja": "今彼の法案を支持するのは計算済みの手だ――次の任期では委員会のポストを貸しにしてもらうぞ。"
+    },
+    "narration": {
+      "en": "The lawmakers negotiated behind closed doors to secure bipartisan backing for the proposed bill.",
+      "ja": "議員たちは提出された法案への超党派の支持を取り付けるため、舞台裏で交渉を行った。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "filibuster",
+        "layer": "speaker_b",
+        "register": "written_formal",
+        "meaning_ja": "議事妨害（長時間演説などで採決を阻止する戦術）",
+        "who_uses": "議会政治・国際ニュース",
+        "caution": "英語圏の政治ニュースで頻出する専門用語です。"
+      },
+      {
+        "term": "moderate faction",
+        "layer": "speaker_b",
+        "register": "written_formal",
+        "meaning_ja": "穏健派の派閥",
+        "who_uses": "政治分析・報道",
+        "caution": "hardliner（強硬派）の対義語として使われます。"
+      },
+      {
+        "term": "bipartisan",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "超党派の（二大政党が協力する）",
+        "who_uses": "政治記事・英検準1級",
+        "caution": "与野党を超えた合意を表す重要形容詞です。"
+      }
+    ]
+  },
+  "police_driver__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "警察官",
+      "en": "Good afternoon. License and registration, please. Do you realize you were going 55 in a 35-mile school zone?",
+      "ja": "こんにちは。免許証と車検証をお願いします。時速35マイルのスクールゾーンを55マイルで走行していた自覚はありますか？"
+    },
+    "speaker_b": {
+      "speaker_name": "運転者",
+      "en": "I'm terribly sorry, Officer! I didn't notice the speed limit sign because the sun was in my eyes.",
+      "ja": "大変申し訳ありません、お巡りさん！太陽が眩しくて制限速度の標識に気づきませんでした。"
+    },
+    "inner_voice": {
+      "speaker_name": "運転者の本音",
+      "en": "Please let me off with a warning... Another citation will make my insurance rates skyrocket!",
+      "ja": "どうか警告だけで見逃してくれ…これ以上違反切符を切られたら自動車保険料が跳ね上がる！"
+    },
+    "narration": {
+      "en": "The patrol officer pulled the motorist over and issued a citation for excessive speeding.",
+      "ja": "パトロール中の警察官は運転手を路肩に停車させ、速度超過に対する違反切符を交付した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "License and registration",
+        "layer": "speaker_a",
+        "register": "spoken_polite",
+        "meaning_ja": "免許証と車両登録証（車検証）",
+        "who_uses": "警察官の交通取締り",
+        "caution": "アメリカの交通取締りで警察官が最初に言う定番フレーズです。"
+      },
+      {
+        "term": "citation",
+        "layer": "narration",
+        "register": "written_formal",
+        "meaning_ja": "（交通違反などの）出頭命令書・違反切符",
+        "who_uses": "警察・法律・ニュース",
+        "caution": "会話では ticket と言い、公式文書では citation を使います。"
+      },
+      {
+        "term": "pull someone over",
+        "layer": "narration",
+        "register": "spoken_casual",
+        "meaning_ja": "（警察が車を）路肩に停車させる",
+        "who_uses": "交通・ニュース・日常会話",
+        "caution": "パトカーに止められる状況を表す必須句動詞です。"
+      }
+    ]
+  },
+  "musicians_collab__specialty_jargon": {
+    "speaker_a": {
+      "speaker_name": "ギタリスト/プロデューサー",
+      "en": "The verse feels a bit muddy around 300 hertz. Let's carve out some low-mids so the vocal cuts through the mix.",
+      "ja": "Aメロが300Hzあたりで少し濁って聴こえるね。ボーカルがミックスの中で抜けてくるようにローミッドを少し削ろう。"
+    },
+    "speaker_b": {
+      "speaker_name": "ボーカル/アレンジャー",
+      "en": "Good call! Also, what if we drop the drums out for two bars right before the chorus to build tension?",
+      "ja": "ナイス判断！あと、サビに入る直前の2小節だけドラムを抜いて緊張感を作るのはどう？"
+    },
+    "inner_voice": {
+      "speaker_name": "ボーカル/アレンジャーの本音",
+      "en": "This track is finally coming together! That groove is gonna sound insane on studio monitors.",
+      "ja": "この曲、ついに形になってきた！このグルーヴはスタジオモニターで聴いたら最高にカッコいいぞ。"
+    },
+    "narration": {
+      "en": "The musicians collaborated in the studio, fine-tuning the arrangement and frequency balance of their track.",
+      "ja": "ミュージシャンたちはスタジオで共同作業を行い、楽曲のアレンジと周波数バランスを微調整した。"
+    },
+    "vocabulary_notes": [
+      {
+        "term": "cut through the mix",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "（音や声が）他の楽器に埋もれず抜けて聴こえる",
+        "who_uses": "音楽制作・音響エンジニア",
+        "caution": "DTMやバンドの音作りで最もよく使われる専門表現です。"
+      },
+      {
+        "term": "two bars / chorus",
+        "layer": "speaker_b",
+        "register": "spoken_casual",
+        "meaning_ja": "2小節／サビ",
+        "who_uses": "ミュージシャン・作曲",
+        "caution": "英語では Aメロ=verse、サビ=chorus、小節=bar と呼びます。"
+      },
+      {
+        "term": "muddy",
+        "layer": "speaker_a",
+        "register": "spoken_casual",
+        "meaning_ja": "（中低音がこもって）濁った音質の",
+        "who_uses": "音響・レコーディング",
+        "caution": "逆に抜ける明るい音は crisp や bright と表現します。"
+      }
+    ]
+  }
+}

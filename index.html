@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1f2d28" />
+  <meta name="description" content="Diorama Vocab - 人物の関係性と状況の箱庭で、会話語・本音・文章語・専門語の違いを立体的に学ぶ英単語Webアプリ" />
+  <meta property="og:title" content="Diorama Vocab | 箱庭・4層レジスター英単語ラボ" />
+  <meta property="og:description" content="誰が・誰に・どんな場面で使う言葉かをミニチュアドールハウス空間で直感的に学べる英語学習Webアプリ" />
+  <meta property="og:image" content="./icons/og-image.png" />
+  <meta property="og:type" content="website" />
+  <title>Diorama Vocab v0.4.0-beta.1 - 箱庭・4層レジスター英単語ラボ</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/diorama-stage.css" />
+</head>
+<body>
+  <div id="update-banner" class="update-banner hidden" role="alert">
+    <span id="update-banner-text">新しいバージョンが利用可能です。</span>
+    <div class="update-banner-actions">
+      <button id="btn-reload-update" class="btn btn-update-now" type="button">🔄 今すぐリロードして更新</button>
+      <button id="btn-dismiss-update" class="btn btn-outline-light" type="button">あとで</button>
+    </div>
+  </div>
+
+  <header class="app-header">
+    <div class="header-left">
+      <h1>Diorama Vocab <span class="subtitle">箱庭・4層レジスター英単語ラボ</span></h1>
+      <span class="version-pill" data-app-version title="現在のアプリバージョン">v0.4.0-beta.1</span>
+    </div>
+    <div class="header-controls">
+      <button id="btn-play-all" class="btn btn-primary" type="button">▶ 4層すべて再生</button>
+      <button id="btn-stop" class="btn btn-secondary" type="button">■ 停止</button>
+      <button id="btn-toggle-debug" class="btn btn-outline-light" type="button">🐞 ログ</button>
+      <label class="toggle-label" title="オプション：OpenAI APIキーを入力すると任意の組み合わせでリアルタイム生成可能">
+        <input type="checkbox" id="toggle-api-mode" />
+        <span>Live AI</span>
+      </label>
+    </div>
+  </header>
+
+  <div id="api-bar" class="api-bar hidden">
+    <input type="password" id="api-key-input" placeholder="OpenAI API Key (sk-...) を入力すると任意の組み合わせを生成できます" />
+    <select id="target-level">
+      <option value="英検2級 (CEFR B1)">英検2級レベル (CEFR B1)</option>
+      <option value="英検準2級 (CEFR A2)">英検準2級レベル (CEFR A2)</option>
+      <option value="英検準1級 (CEFR B2)">英検準1級レベル (CEFR B2)</option>
+    </select>
+    <button id="btn-generate-live" class="btn btn-accent" type="button">AIで新規生成</button>
+    <span id="api-status" class="api-status"></span>
+  </div>
+
+  <main class="workspace">
+    <aside class="panel panel-left">
+      <section class="tray-section">
+        <h2>1. 関係性ペアを選択（22種類）</h2>
+        <p class="hint">知らない人・少し知っている人・習い事・家族・政治・現場の専門職まで網羅。</p>
+        <div id="pair-category-tabs" class="category-tabs"></div>
+        <div id="pair-list" class="card-grid"></div>
+      </section>
+
+      <section class="tray-section">
+        <h2>2. 状況カードを選択（9種類）</h2>
+        <p class="hint">優しい指導・厳しい指導・子どもモード・大人モード・現場専門用語など。</p>
+        <div id="situation-category-tabs" class="category-tabs"></div>
+        <div id="situation-list" class="card-grid"></div>
+      </section>
+
+      <section class="tray-section compare-box">
+        <h2>3. 関係性スワップ比較</h2>
+        <p class="hint">別の関係性と比べ、言葉遣いやレジスターの変化を並べて確認します。</p>
+        <select id="compare-select" class="full-select"></select>
+        <div id="shift-list" class="shift-list"></div>
+      </section>
+    </aside>
+
+    <section class="stage-column">
+      <div id="fallback-notice" class="fallback-notice hidden">
+        <span id="fallback-notice-text"></span>
+      </div>
+
+      <div class="dollhouse-wrapper">
+        <div class="dollhouse-header">
+          <div class="badge-group">
+            <span id="scene-badge" class="scene-badge">先生 × 生徒</span>
+            <span id="situation-badge" class="situation-badge">状況：宿題・約束・手続きを忘れた</span>
+          </div>
+          <div class="layer-toggles">
+            <label><input type="checkbox" class="layer-filter" value="speaker_a" checked /> 発話A</label>
+            <label><input type="checkbox" class="layer-filter" value="speaker_b" checked /> 返答B</label>
+            <label><input type="checkbox" class="layer-filter" value="inner_voice" checked /> 心の声</label>
+            <label><input type="checkbox" class="layer-filter" value="narration" checked /> ナレーター</label>
+          </div>
+        </div>
+
+        <div class="dollhouse-room" id="dollhouse-room">
+          <div class="room-wall-left"></div>
+          <div class="room-wall-right"></div>
+          <div class="room-floor"></div>
+          <div class="room-prop prop-window">🪟</div>
+          <div class="room-prop prop-desk">🪑</div>
+
+          <div class="doll doll-a" id="doll-a">
+            <div class="speech-bubble bubble-a" id="bubble-a">...</div>
+            <div class="doll-avatar" id="avatar-a">👩‍🏫</div>
+            <div class="doll-label" id="label-a">先生 (A)</div>
+          </div>
+
+          <div class="doll doll-b" id="doll-b">
+            <div class="thought-bubble" id="bubble-inner">💭 ...</div>
+            <div class="speech-bubble bubble-b" id="bubble-b">...</div>
+            <div class="doll-avatar" id="avatar-b">🧑‍🎓</div>
+            <div class="doll-label" id="label-b">生徒 (B)</div>
+          </div>
+
+          <div class="narrator-bar" id="narrator-bar">
+            <span class="narrator-tag">🎙️ NARRATOR（客観・文章語・専門語）</span>
+            <p id="narrator-text-en" class="narrator-en"></p>
+            <p id="narrator-text-ja" class="narrator-ja"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="layers-container" id="layers-container"></div>
+    </section>
+
+    <aside class="panel panel-right">
+      <h2>4. 単語の「箱」インスペクター</h2>
+      <p class="hint">誰がどこで使う言葉か（丁寧口語／日常口語／本音／文章語・専門語）を解説します。</p>
+      <div class="legend">
+        <span class="tag tag-spoken_polite">丁寧口語</span>
+        <span class="tag tag-spoken_casual">日常口語</span>
+        <span class="tag tag-inner_thought">本音・スラング</span>
+        <span class="tag tag-written_formal">文章語・専門語</span>
+      </div>
+      <div id="vocab-list" class="vocab-list"></div>
+    </aside>
+  </main>
+
+  <footer class="app-footer">
+    <span>&copy; 2026 @egoaid</span>
+    <span>Version: <strong data-app-version>v0.4.0-beta.1</strong> (2026-12-06)</span>
+    <button id="btn-check-update" class="btn btn-mini" type="button">更新を確認</button>
+  </footer>
+
+  <section id="debug-panel" class="debug-panel">
+    <div class="debug-header">
+      <div class="debug-title-group">
+        <span class="debug-dot" id="debug-status-dot"></span>
+        <strong>🐞 Debug Console</strong>
+        <span id="debug-summary" class="debug-summary">初期化待機中...</span>
+      </div>
+      <div class="debug-actions">
+        <button id="btn-run-selftest" class="btn btn-mini" type="button">動作診断</button>
+        <button id="btn-copy-log" class="btn btn-mini" type="button">📋 コピー</button>
+        <button id="btn-download-log" class="btn btn-mini btn-accent" type="button">💾 ログ書き出し</button>
+        <button id="btn-clear-log" class="btn btn-mini" type="button">クリア</button>
+        <button id="btn-minimize-debug" class="btn btn-mini" type="button">開閉</button>
+      </div>
+    </div>
+    <div id="debug-log-output" class="debug-log-output"></div>
+  </section>
+
+  <script src="./js/version.js"></script>
+  <script src="./js/debug-logger.js"></script>
+  <script src="./js/data-loader.js"></script>
+  <script src="./js/audio-core.js"></script>
+  <script src="./js/ui-render.js"></script>
+  <script src="./js/app-main.js"></script>
+</body>
+</html>

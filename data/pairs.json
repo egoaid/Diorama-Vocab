@@ -1,0 +1,398 @@
+[
+  {
+    "id": "teacher_student",
+    "category": "学校・職場",
+    "label": "先生 × 生徒",
+    "sub": "指導する立場と指導される生徒",
+    "a": {
+      "name": "先生",
+      "avatar": "👩‍🏫",
+      "pitch": 1.0,
+      "rate": 0.96
+    },
+    "b": {
+      "name": "生徒",
+      "avatar": "🧑‍🎓",
+      "pitch": 1.12,
+      "rate": 1.02
+    }
+  },
+  {
+    "id": "boss_subordinate",
+    "category": "学校・職場",
+    "label": "上司 × 部下",
+    "sub": "職場の責任者と担当者",
+    "a": {
+      "name": "上司",
+      "avatar": "👔",
+      "pitch": 0.9,
+      "rate": 0.95
+    },
+    "b": {
+      "name": "部下",
+      "avatar": "💼",
+      "pitch": 1.05,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "best_friends",
+    "category": "親しい間柄",
+    "label": "親友同士",
+    "sub": "気を使わない対等な友達",
+    "a": {
+      "name": "友達A",
+      "avatar": "🧢",
+      "pitch": 1.08,
+      "rate": 1.06
+    },
+    "b": {
+      "name": "友達B",
+      "avatar": "🎧",
+      "pitch": 1.15,
+      "rate": 1.08
+    }
+  },
+  {
+    "id": "parent_child",
+    "category": "家族",
+    "label": "母親 × 子ども",
+    "sub": "家庭内の親子のやり取り",
+    "a": {
+      "name": "母親",
+      "avatar": "👩",
+      "pitch": 1.14,
+      "rate": 1.0
+    },
+    "b": {
+      "name": "子ども",
+      "avatar": "👦",
+      "pitch": 1.25,
+      "rate": 1.05
+    }
+  },
+  {
+    "id": "couple",
+    "category": "親しい間柄",
+    "label": "恋人同士",
+    "sub": "親密で感情がストレートに出る関係",
+    "a": {
+      "name": "パートナーA",
+      "avatar": "👩🏻‍🦰",
+      "pitch": 1.12,
+      "rate": 1.02
+    },
+    "b": {
+      "name": "パートナーB",
+      "avatar": "🧔🏻",
+      "pitch": 0.94,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "cafe_barista_customer",
+    "category": "知らない人同士",
+    "label": "喫茶店の店員 × 客",
+    "sub": "初対面の接客と注文・カスタマイズ",
+    "a": {
+      "name": "店員",
+      "avatar": "🧑‍🍳",
+      "pitch": 1.06,
+      "rate": 1.0
+    },
+    "b": {
+      "name": "お客さん",
+      "avatar": "🧍",
+      "pitch": 0.98,
+      "rate": 0.98
+    }
+  },
+  {
+    "id": "street_strangers",
+    "category": "知らない人同士",
+    "label": "道で出会った知らない人同士",
+    "sub": "道を尋ねる・落とし物を拾うなどの一期一会",
+    "a": {
+      "name": "通行人A",
+      "avatar": "🚶",
+      "pitch": 1.02,
+      "rate": 0.98
+    },
+    "b": {
+      "name": "通行人B",
+      "avatar": "🎒",
+      "pitch": 1.1,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "cityhall_clerk_citizen",
+    "category": "知らない人同士",
+    "label": "市役所の窓口職員 × 市民",
+    "sub": "公的手続き・書類提出のフォーマルな会話",
+    "a": {
+      "name": "窓口職員",
+      "avatar": "🗂️",
+      "pitch": 0.96,
+      "rate": 0.95
+    },
+    "b": {
+      "name": "市民",
+      "avatar": "🧑",
+      "pitch": 1.04,
+      "rate": 0.98
+    }
+  },
+  {
+    "id": "doctor_patient",
+    "category": "少し知っている人",
+    "label": "病院の医師 × 患者",
+    "sub": "診察室での症状説明と専門的な助言",
+    "a": {
+      "name": "医師",
+      "avatar": "🩺",
+      "pitch": 0.94,
+      "rate": 0.94
+    },
+    "b": {
+      "name": "患者",
+      "avatar": "🤒",
+      "pitch": 1.06,
+      "rate": 0.98
+    }
+  },
+  {
+    "id": "child_teacher_parent",
+    "category": "少し知っている人",
+    "label": "子どもの担任の先生 × 親",
+    "sub": "保護者面談・連絡帳レベルの丁寧な距離感",
+    "a": {
+      "name": "担任の先生",
+      "avatar": "🏫",
+      "pitch": 1.04,
+      "rate": 0.96
+    },
+    "b": {
+      "name": "保護者",
+      "avatar": "👩🏻",
+      "pitch": 1.08,
+      "rate": 0.98
+    }
+  },
+  {
+    "id": "fellow_parents",
+    "category": "少し知っている人",
+    "label": "子どもの親同士（ママ友・パパ友）",
+    "sub": "送り迎えや学校行事で顔を合わせる丁寧な間柄",
+    "a": {
+      "name": "保護者A",
+      "avatar": "🤱",
+      "pitch": 1.1,
+      "rate": 1.0
+    },
+    "b": {
+      "name": "保護者B",
+      "avatar": "👨🏻",
+      "pitch": 0.96,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "distant_relatives",
+    "category": "少し知っている人",
+    "label": "年に一度会う程度の親戚",
+    "sub": "親しみはあるが近況を探り合う絶妙な距離感",
+    "a": {
+      "name": "叔母・叔父",
+      "avatar": "👵",
+      "pitch": 1.06,
+      "rate": 0.96
+    },
+    "b": {
+      "name": "甥・姪",
+      "avatar": "🧑🏻‍💼",
+      "pitch": 1.0,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "neighbors",
+    "category": "少し知っている人",
+    "label": "近所の隣人同士",
+    "sub": "挨拶と生活トラブル・おすそ分けの世間話",
+    "a": {
+      "name": "隣人A",
+      "avatar": "🏡",
+      "pitch": 1.02,
+      "rate": 0.98
+    },
+    "b": {
+      "name": "隣人B",
+      "avatar": "🪴",
+      "pitch": 1.08,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "ballet_teacher_student",
+    "category": "習い事",
+    "label": "バレエの先生 × 生徒",
+    "sub": "姿勢・表現力・レッスン指導の独特の言葉遣い",
+    "a": {
+      "name": "バレエ先生",
+      "avatar": "🩰",
+      "pitch": 1.1,
+      "rate": 0.95
+    },
+    "b": {
+      "name": "バレエ生徒",
+      "avatar": "👧",
+      "pitch": 1.2,
+      "rate": 1.02
+    }
+  },
+  {
+    "id": "piano_teacher_student",
+    "category": "習い事",
+    "label": "ピアノの先生 × 生徒",
+    "sub": "リズム・タッチ・練習不足をめぐるレッスン会話",
+    "a": {
+      "name": "ピアノ先生",
+      "avatar": "🎹",
+      "pitch": 1.06,
+      "rate": 0.95
+    },
+    "b": {
+      "name": "ピアノ生徒",
+      "avatar": "🧒",
+      "pitch": 1.18,
+      "rate": 1.02
+    }
+  },
+  {
+    "id": "siblings",
+    "category": "家族",
+    "label": "兄弟・姉妹同士",
+    "sub": "遠慮ゼロの本音とツッコミが飛び交う関係",
+    "a": {
+      "name": "兄・姉",
+      "avatar": "🧑🏽",
+      "pitch": 1.02,
+      "rate": 1.05
+    },
+    "b": {
+      "name": "弟・妹",
+      "avatar": "👦🏽",
+      "pitch": 1.18,
+      "rate": 1.08
+    }
+  },
+  {
+    "id": "married_couple",
+    "category": "家族",
+    "label": "夫婦同士",
+    "sub": "家事分担・家計・生活のリアルなパートナー会話",
+    "a": {
+      "name": "妻・パートナー",
+      "avatar": "👩🏼",
+      "pitch": 1.08,
+      "rate": 1.0
+    },
+    "b": {
+      "name": "夫・パートナー",
+      "avatar": "👨🏼",
+      "pitch": 0.92,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "politician_voter",
+    "category": "政治・社会",
+    "label": "政治家 × 有権者",
+    "sub": "街頭や集会で支持を訴える政治家と生活者の声",
+    "a": {
+      "name": "政治家",
+      "avatar": "🎙️",
+      "pitch": 0.9,
+      "rate": 0.94
+    },
+    "b": {
+      "name": "有権者",
+      "avatar": "🗳️",
+      "pitch": 1.04,
+      "rate": 1.0
+    }
+  },
+  {
+    "id": "politician_reporter",
+    "category": "政治・社会",
+    "label": "政治家 × 記者",
+    "sub": "鋭く追及する記者と巧みにかわす政治家の攻防",
+    "a": {
+      "name": "政治記者",
+      "avatar": "📰",
+      "pitch": 1.02,
+      "rate": 1.04
+    },
+    "b": {
+      "name": "政治家",
+      "avatar": "🏛️",
+      "pitch": 0.88,
+      "rate": 0.94
+    }
+  },
+  {
+    "id": "politicians_backroom",
+    "category": "政治・社会",
+    "label": "政治家同士（舞台裏の駆け引き）",
+    "sub": "法案・票読み・党内力学をめぐる政治家同士の会話",
+    "a": {
+      "name": "ベテラン議員",
+      "avatar": "🕴️",
+      "pitch": 0.86,
+      "rate": 0.93
+    },
+    "b": {
+      "name": "若手議員",
+      "avatar": "💼",
+      "pitch": 0.98,
+      "rate": 0.98
+    }
+  },
+  {
+    "id": "police_driver",
+    "category": "専門・現場",
+    "label": "交通取締りの警察官 × 運転者",
+    "sub": "違反切符・免許提示・苦しい言い訳と交通専門用語",
+    "a": {
+      "name": "警察官",
+      "avatar": "👮",
+      "pitch": 0.9,
+      "rate": 0.94
+    },
+    "b": {
+      "name": "運転者",
+      "avatar": "🚗",
+      "pitch": 1.08,
+      "rate": 1.04
+    }
+  },
+  {
+    "id": "musicians_collab",
+    "category": "専門・現場",
+    "label": "ミュージシャン同士（制作・リハーサル）",
+    "sub": "同じ楽曲を仕上げる共同作業と音楽専門用語",
+    "a": {
+      "name": "ギタリスト/プロデューサー",
+      "avatar": "🎸",
+      "pitch": 0.96,
+      "rate": 1.02
+    },
+    "b": {
+      "name": "ボーカル/アレンジャー",
+      "avatar": "🎤",
+      "pitch": 1.1,
+      "rate": 1.02
+    }
+  }
+]

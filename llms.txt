@@ -1,0 +1,10 @@
+# Diorama Vocab (v0.4.0-beta.1)
+> A miniature dollhouse-style English vocabulary and pragmatics learning web application with external JSON scenario datasets.
+
+## Dataset Structure
+- data/pairs.json: 22 character relationship pairs across 7 social domains.
+- data/situations.json: 9 situation & tone cards (gentle/strict mentor, kid/adult talk modes, specialty jargon).
+- data/scenes.json: 37 curated 4-layer English dialogue & vocabulary scenes.
+
+## Copyright
+(c) 2026 @egoaid
